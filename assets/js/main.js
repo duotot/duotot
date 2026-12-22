@@ -128,5 +128,33 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // Nightstand Day / Amber OLED Mode Toggle
+  const toggleDayBtn = document.getElementById('toggle-day');
+  const toggleOledBtn = document.getElementById('toggle-oled');
+  const previewBox = document.getElementById('nightstand-preview-box');
+  const modeLabel = document.getElementById('preview-mode-label');
+  const previewNote = document.getElementById('preview-note');
+
+  if (toggleDayBtn && toggleOledBtn && previewBox) {
+    toggleDayBtn.addEventListener('click', () => {
+      toggleDayBtn.classList.add('active');
+      toggleDayBtn.classList.remove('oled-active');
+      toggleOledBtn.classList.remove('active', 'oled-active');
+      previewBox.classList.remove('mode-oled');
+      previewBox.classList.add('mode-day');
+      if (modeLabel) modeLabel.textContent = 'Daytime Clarity';
+      if (previewNote) previewNote.textContent = 'Soft, high-contrast daytime aesthetic with warm neutral cards and clear typography.';
+    });
+
+    toggleOledBtn.addEventListener('click', () => {
+      toggleOledBtn.classList.add('active', 'oled-active');
+      toggleDayBtn.classList.remove('active');
+      previewBox.classList.remove('mode-day');
+      previewBox.classList.add('mode-oled');
+      if (modeLabel) modeLabel.textContent = '3 AM Amber OLED';
+      if (previewNote) previewNote.textContent = 'Ultra-dim, low-glare amber spectrum (>600nm) on pure OLED black to preserve baby and parent sleep melatonin.';
+    });
+  }
 });
 

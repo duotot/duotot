@@ -13,9 +13,12 @@
   <meta property="og:description" content="Simple, local-first baby care tracking for mom and dad. Zero cloud storage, 1-handed quick logging, and pediatrician reports.">
   <meta property="og:image" content="assets/images/feature_graphic.png">
 
-  <!-- Favicon -->
+  <!-- Favicon & Fonts -->
   <link rel="icon" type="image/png" href="assets/images/app_icon.png">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=3">
 </head>
 <body>
 
@@ -30,9 +33,9 @@
         </div>
       </a>
       <nav class="main-nav">
+        <a href="#compare">Why Duotot</a>
         <a href="#features">Features</a>
         <a href="#gallery">Screenshots</a>
-        <a href="#video">Video</a>
         <a href="#faq">FAQ</a>
         <a href="privacy.html">Privacy</a>
         <a href="#download" class="btn-header">Get App</a>
@@ -46,17 +49,17 @@
       <div class="hero-content">
         <div class="eyebrow-badge">
           <span class="eyebrow-dot"></span>
-          <span>100% Local-First • Zero Cloud Storage</span>
+          <span>100% Local-First • Zero Subscriptions • Zero Ads</span>
         </div>
         <h1 class="hero-title">
           The Baby Tracker Designed for <span class="accent">Exhausted Parents</span>.
         </h1>
         <p class="hero-desc">
-          Track feeds, diapers, and sleep in seconds. Keep both parents in sync over private home Wi-Fi without cloud accounts, subscriptions, or data brokers.
+          Log feeds, diapers, and sleep with one hand in seconds. Keep both parents in sync over private home Wi-Fi without cloud accounts, subscriptions, or invasive data brokers.
         </p>
 
         <div class="hero-cta-group">
-          <a href="#download" class="btn-primary">
+          <a href="https://play.google.com/store/apps/details?id=com.duotot.app&pcampaignid=web_share" class="btn-primary" target="_blank" rel="noopener">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
               <path d="M3.609 1.814L13.792 12 3.61 22.186a2.003 2.003 0 0 1-.61-.956V2.77c.12-.375.335-.71.61-.956zm11.597 11.6L6.55 22.07a2.01 2.01 0 0 0 1.258.43c.47 0 .93-.16 1.3-.47l7.734-4.47-1.636-4.146zm0-2.828l1.636-4.146L9.108 1.97a2.01 2.01 0 0 0-1.3-.47c-.47 0-.93.16-1.258.43l8.656 8.656zm1.414 1.414l2.122 1.226c.74.426 1.258 1.18 1.258 2.044s-.518 1.618-1.258 2.044l-2.122 1.226v-6.54z"/>
             </svg>
@@ -99,6 +102,70 @@
     </div>
   </section>
 
+  <!-- Hero Comparison Banner -->
+  <section class="comparison-section" id="compare">
+    <div class="container">
+      <div class="comparison-card">
+        <div class="comparison-header">
+          <div class="section-tag">Zero Compromises</div>
+          <h2 class="section-title">Typical Baby Apps vs. Duotot</h2>
+          <p class="section-desc">Why tired parents are ditching subscription trackers and cloud headaches.</p>
+        </div>
+        <div class="comparison-grid">
+          <div class="comparison-col typical">
+            <h4>
+              <span class="cross">✕</span>
+              Typical Baby Apps
+            </h4>
+            <ul>
+              <li>
+                <span class="cross">✕</span>
+                <span><strong>$60/year continuous subscriptions</strong> to unlock basic daily logs.</span>
+              </li>
+              <li>
+                <span class="cross">✕</span>
+                <span><strong>Invasive data brokers</strong> collecting baby milestones to target ads.</span>
+              </li>
+              <li>
+                <span class="cross">✕</span>
+                <span><strong>Cluttered with banner ads & popups</strong> that get in the way at 3 AM.</span>
+              </li>
+              <li>
+                <span class="cross">✕</span>
+                <span><strong>Cloud outages & sync failures</strong> when servers go down or Wi-Fi drops.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="comparison-col duotot">
+            <div class="comparison-badge">Parent Recommended</div>
+            <h4>
+              <span class="check">✓</span>
+              Duotot
+            </h4>
+            <ul>
+              <li>
+                <span class="check">✓</span>
+                <span><strong>100% Free forever ($0)</strong> — No subscriptions, paywalls, or feature locks.</span>
+              </li>
+              <li>
+                <span class="check">✓</span>
+                <span><strong>100% Private local-first</strong> — Your baby's data never leaves your devices.</span>
+              </li>
+              <li>
+                <span class="check">✓</span>
+                <span><strong>Zero advertisements</strong> — Clean, peaceful nursery UI designed for tired eyes.</span>
+              </li>
+              <li>
+                <span class="check">✓</span>
+                <span><strong>Works offline anywhere</strong> — Direct phone-to-phone Wi-Fi sync merges automatically.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Core Features Section -->
   <section class="features" id="features">
     <div class="container">
@@ -111,42 +178,54 @@
       <div class="features-grid">
         <!-- Feature 1 -->
         <div class="feature-card">
-          <div class="feature-icon-box" style="color: var(--accent-amber);">🍼</div>
+          <div class="feature-icon-box" style="color: var(--accent-amber); background: rgba(245, 158, 11, 0.1);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
           <h3>1-Handed Quick Logging</h3>
           <p>One-touch radial dial placed right under your thumb. Tap Left feed, Right feed, Bottle, or Diaper in the dark without fumbling or typing while holding your baby.</p>
         </div>
 
         <!-- Feature 2 -->
         <div class="feature-card">
-          <div class="feature-icon-box" style="color: var(--accent-green);">🔒</div>
+          <div class="feature-icon-box" style="color: var(--accent-green); background: rgba(56, 161, 105, 0.1);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
           <h3>Zero-Cloud Wi-Fi Sync</h3>
           <p>Baby records sync peer-to-peer between Mom and Dad's phones directly over your private home Wi-Fi router. No central servers, no cloud leaks, and zero data brokers.</p>
         </div>
 
         <!-- Feature 3 -->
         <div class="feature-card">
-          <div class="feature-icon-box" style="color: var(--accent-teal);">🩺</div>
+          <div class="feature-icon-box" style="color: var(--accent-teal); background: rgba(38, 166, 154, 0.1);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
           <h3>Doctor-Ready Reports</h3>
           <p>Bring organized clinical observations to pediatrician visits. Summarize 24h, 48h, or 7-day feeding intervals, diaper frequency, and export a clean PDF with one tap.</p>
         </div>
 
         <!-- Feature 4 -->
         <div class="feature-card">
-          <div class="feature-icon-box" style="color: var(--accent-coral);">📊</div>
+          <div class="feature-icon-box" style="color: var(--accent-coral); background: var(--accent-coral-light);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
           <h3>Caregiver Teamwork & Stats</h3>
           <p>Transparent duty split shows who fed and changed throughout the week. Shift summary cards make handover transitions smooth and stress-free.</p>
         </div>
 
         <!-- Feature 5 -->
         <div class="feature-card">
-          <div class="feature-icon-box" style="color: #4285F4;">🎙️</div>
+          <div class="feature-icon-box" style="color: #4285F4; background: rgba(66, 133, 244, 0.1);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+          </div>
           <h3>Hands-Free Voice Notes</h3>
           <p>Speak naturally to log care events when your hands are full. Powered by your device's native speech recognition with zero background listening or audio retention.</p>
         </div>
 
         <!-- Feature 6 -->
         <div class="feature-card">
-          <div class="feature-icon-box" style="color: var(--accent-purple);">🌙</div>
+          <div class="feature-icon-box" style="color: var(--accent-purple); background: rgba(126, 87, 194, 0.1);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </div>
           <h3>OLED Nightstand Mode</h3>
           <p>Ultra-low glare dark display keeps sleep environments calm during nighttime feeds. Subtle timers won't wake your resting newborn.</p>
         </div>
@@ -241,21 +320,31 @@
       <div class="faq-list">
         <div class="faq-item open">
           <button class="faq-question">
-            <span>Is my baby's data stored on an external cloud server?</span>
+            <span>Will Duotot sync if my partner is at work?</span>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-answer">
-            <strong>No.</strong> Duotot is strictly local-first. All care entries, timers, and photos are saved exclusively on your device in an on-device SQLite database. We do not operate cloud databases or tracking servers, and your baby's records never leave your devices to any cloud server operated by us.
+            <strong>Yes!</strong> Both parents can log entries freely anywhere—at work, in the car, or while traveling—even without an active internet connection. The moment both caregiver phones connect to your home Wi-Fi network, Duotot automatically discovers your partner's device and merges both timelines seamlessly with zero lost records. The next parent on duty always knows exactly when baby last fed.
           </div>
         </div>
 
         <div class="faq-item">
           <button class="faq-question">
-            <span>How does family sync work between Mom and Dad?</span>
+            <span>Can I print reports for our pediatrician?</span>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-answer">
-            Syncing happens peer-to-peer strictly across your private home Wi-Fi network using local IP transport and mutual cryptographic handshake. When both phones are connected to your home Wi-Fi router, updates synchronize automatically without passing through the internet or external cloud services.
+            <strong>Yes.</strong> With one tap in the Stats tab, Duotot generates a clean, factual 1-page PDF checkup summary showing exact feeding volumes, nursing side durations, diaper elimination counts, and sleep stretches for the last 24h, 48h, 7 days, or 30 days. You can print it directly, email it to your doctor, or copy the formatted clinical summary into patient portals like MyChart.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Is my baby's data private? Will it ever be sold?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            <strong>100% Private.</strong> Duotot operates with zero cloud servers, zero tracking scripts, and zero data brokers. All baby records, weights, milestone photos, and timestamps stay exclusively on your devices in an encrypted local database. Your baby's private moments stay strictly yours.
           </div>
         </div>
 
@@ -265,7 +354,17 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-answer">
-            No! You can log feeds, diapers, naps, and view timelines completely offline. Even if your internet is down or you are traveling on airplane mode, the app functions smoothly.
+            <strong>No!</strong> You can log feeds, diapers, naps, and view timelines completely offline. Even during power outages, internet blackouts, or on airplane mode while flying, the app functions flawlessly.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What if our Wi-Fi router blocks peer discovery (client isolation)?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            Duotot includes built-in manual IP and QR-code direct connect fallback options in Family & Sharing settings. Even if your mesh router blocks broadcast beacons, paired phones can sync reliably using direct local IP addresses.
           </div>
         </div>
 
@@ -275,17 +374,7 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-answer">
-            Yes. You can export a passphrase-encrypted backup file (<code>.babycare</code>) at any time. You can save this file to a USB drive, your computer, or private personal storage and restore it on any new device.
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>How does the pediatrician checkup report work?</span>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </button>
-          <div class="faq-answer">
-            With one tap in the Stats tab, Duotot aggregates your baby's 24h, 48h, 7-day, or 30-day feeding intervals, diaper elimination counts, and temperature checks into a clean printable Doctor PDF report or a formatted text summary ready to paste into your patient portal (such as MyChart).
+            Yes. You can export a passphrase-encrypted backup file (<code>.babycare</code>) at any time. You can save this file to personal cloud storage, email it to yourself, or keep it on a computer and restore it on any new device.
           </div>
         </div>
       </div>
@@ -297,13 +386,15 @@
     <div class="container">
       <div class="cta-box">
         <h2>Ready for Calmer, Simpler Baby Care?</h2>
-        <p>Join thousands of parents tracking feeds, diapers, and sleep with peace of mind and zero cloud tracking.</p>
-        <a href="https://play.google.com/store/apps/details?id=com.babycare.baby_care" class="btn-primary" target="_blank" rel="noopener">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M3.609 1.814L13.792 12 3.61 22.186a2.003 2.003 0 0 1-.61-.956V2.77c.12-.375.335-.71.61-.956zm11.597 11.6L6.55 22.07a2.01 2.01 0 0 0 1.258.43c.47 0 .93-.16 1.3-.47l7.734-4.47-1.636-4.146zm0-2.828l1.636-4.146L9.108 1.97a2.01 2.01 0 0 0-1.3-.47c-.47 0-.93.16-1.258.43l8.656 8.656zm1.414 1.414l2.122 1.226c.74.426 1.258 1.18 1.258 2.044s-.518 1.618-1.258 2.044l-2.122 1.226v-6.54z"/>
-          </svg>
-          <span>Download on Google Play</span>
-        </a>
+        <p>Start tracking feeds, diapers, and sleep with peace of mind and zero cloud tracking.</p>
+        <div class="hero-cta-group" style="justify-content: center; margin-top: 24px; margin-bottom: 0;">
+          <a href="https://play.google.com/store/apps/details?id=com.duotot.app&pcampaignid=web_share" class="btn-primary" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M3.609 1.814L13.792 12 3.61 22.186a2.003 2.003 0 0 1-.61-.956V2.77c.12-.375.335-.71.61-.956zm11.597 11.6L6.55 22.07a2.01 2.01 0 0 0 1.258.43c.47 0 .93-.16 1.3-.47l7.734-4.47-1.636-4.146zm0-2.828l1.636-4.146L9.108 1.97a2.01 2.01 0 0 0-1.3-.47c-.47 0-.93.16-1.258.43l8.656 8.656zm1.414 1.414l2.122 1.226c.74.426 1.258 1.18 1.258 2.044s-.518 1.618-1.258 2.044l-2.122 1.226v-6.54z"/>
+            </svg>
+            <span>Download on Google Play</span>
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -331,7 +422,7 @@
             <li><a href="privacy.html">Privacy Policy</a></li>
             <li><a href="terms.html">Terms of Service</a></li>
             <li><a href="support.html">Help & Support</a></li>
-            <li><a href="https://github.com" target="_blank" rel="noopener">GitHub Project</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.duotot.app&pcampaignid=web_share" target="_blank" rel="noopener">Google Play Store</a></li>
           </ul>
         </div>
       </div>
@@ -341,6 +432,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=2"></script>
 </body>
 </html>
